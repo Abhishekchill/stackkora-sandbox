@@ -1,0 +1,3 @@
+# StackKora sandbox
+
+A test repository for StackKora experiments. Not a real project.
